@@ -111,6 +111,7 @@ function Notes() {
           if (!res.ok) {
             throw new Error('The server answered ' + res.status)
           }
+          setError('')
           setNotes((prev) => prev.filter((note) => note.id !== id))
         } catch (err) {
           setError(err.message)
